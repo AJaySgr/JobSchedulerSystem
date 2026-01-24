@@ -1,0 +1,22 @@
+export const JOB_STATUS = {
+    SCHEDULED: 'SCHEDULED',
+    PAUSED: 'PAUSED',
+    CANCELLED: 'CANCELLED'
+}
+
+export const SCHEDULE_TYPE = {
+    IMMEDIATE: 'IMMEDIATE',
+    ONE_TIME: 'ONE_TIME',
+    RECURRING: 'RECURRING'
+}
+
+export const RETRY_STRATEGY = {
+    FIXED: 'FIXED',
+    EXPONENTIAL: 'EXPONENTIAL'
+}
+
+export const PRIORITY = {
+    LOW: 'LOW',
+    MEDIUM: 'MEDIUM',
+    HIGH: 'HIGH'
+}
